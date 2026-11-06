@@ -76,7 +76,7 @@ Start in safe mode — `python Heaven3D_Hub.py --safe-mode` (or `HEAVEN3D_SAFE_M
 
 **Is Heaven3D really pure Python?** The engine code is Python; rendering goes through OpenGL (ModernGL), window/input/audio through pygame, and hot loops can be JIT-compiled by Numba. There's no other engine underneath.
 
-**Can I sell games made with Heaven3D?** The engine is Apache 2.0. The MakeHuman Characters and Tropical Islands assets are CC0. The HQ FPS Weapons assets remain under the HQ FPS Template's licence — check it before shipping a commercial game with them.
+**Can I sell games made with Heaven3D?** The engine is Apache 2.0. The MakeHuman Characters and Tropical Islands assets are CC0. The HQ FPS Weapons assets were made by lolgg313 and are free to use in games made with Heaven3D (personal or commercial), but the raw files may not be redistributed or used outside Heaven3D — see their [assets licence](https://github.com/lolgg313/Heaven3D/blob/main/packages/hqfps_weapons/ASSETS_LICENSE.md).
 
 **Does it support multiplayer / VR / mobile?** Not built in. Windows, Linux and macOS desktop are the supported targets.
 
