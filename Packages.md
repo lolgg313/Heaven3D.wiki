@@ -16,6 +16,8 @@ Packages add features to **the Hub**, **the editor** and **your games**. They ar
 | **Tropical Islands** | 1.1.1 | Editor, Game | one-click procedural tropical islands with LOD vegetation, *Tropical Island* template | [[Tropical Islands]] |
 | **HQ FPS Weapons** | 0.4.0 | Editor, Game | 20 GPU-skinned first-person weapons with animations, sounds and stats, *HQ FPS Arena* template | [[HQ FPS Weapons]] |
 
+**Asset licences.** Package code is Apache 2.0 like the engine. Assets: MakeHuman Characters and Tropical Islands are **CC0**; HQ FPS Weapons assets are by lolgg313, **free in Heaven3D games only, no redistribution of the raw files** ([licence](https://github.com/lolgg313/Heaven3D/blob/main/packages/hqfps_weapons/ASSETS_LICENSE.md)).
+
 ## Installing and using packages
 
 1. In the Hub, open **Packages**.
